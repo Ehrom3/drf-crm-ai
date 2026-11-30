@@ -1,12 +1,14 @@
 import os
-from datetime import timedelta
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
+from datetime import timedelta
 
-SECRET_KEY = os.getenv('DJANGO_SECRET_KEY', 'dev-secret-key-change-me-in-production')
-DEBUG = os.getenv('DJANGO_DEBUG', 'True') == 'True'
-ALLOWED_HOSTS = [host.strip() for host in os.getenv('DJANGO_ALLOWED_HOSTS', 'localhost,127.0.0.1,testserver').split(',')]
+
+SECRET_KEY = 'django-insecure-change-this-key-before-deployment'
+DEBUG=False
+ALLOWED_HOSTS='138.68.41.206','127.0.0.1','localhost'
+
 
 INSTALLED_APPS = [
     'django.contrib.admin',
